@@ -25,9 +25,9 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 ## How it works
 
-**The problem.** The picture in a mirror is drawn with a camera behind the wall. Open San Andreas changes the projection matrix of that camera so that everything between the camera and the mirror is cut off. Its formula is for the usual depth, with 0 near the camera and 1 far away. Proper Shaders has an option for reversed depth, with 1 near and 0 far. With that option, the formula cuts off the room and leaves the back of the wall.
+**The problem.** The picture in a mirror is drawn with a camera behind the wall. [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) changes the projection matrix of that camera so that everything between the camera and the mirror is cut off. Its formula is for the usual depth, with 0 near the camera and 1 far away. [Proper Shaders](https://www.patreon.com/djjr) has an option for reversed depth, with 1 near and 0 far. With that option, the formula cuts off the room and leaves the back of the wall.
 
-**The fix.** After Open San Andreas has changed the matrix and before anything is drawn, we calculate the matrix again for reversed depth. Afterwards, the original matrix is put back by Open San Andreas as usual.
+**The fix.** After [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) has changed the matrix and before anything is drawn, we calculate the matrix again for reversed depth. Afterwards, the original matrix is put back by [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) as usual.
 
 ### Addresses in gta_sa.exe 1.0 US
 
@@ -46,7 +46,7 @@ We read, call or change these addresses:
 
 ## Build and tests
 
-Put the `bin` folder of llvm-mingw in `PATH` and run this in a shell such as Git Bash:
+Put the `bin` folder of [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in `PATH` and run this in a shell such as [Git Bash](https://git-scm.com/downloads):
 
     sh build.sh
 
