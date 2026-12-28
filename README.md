@@ -38,7 +38,7 @@ We read, call or change these addresses:
 | `0x53DFCE` | `FIRST_CALL_IN_RENDER_SCENE` | call CCarFXRenderer::PreRenderUpdate, before the first model is drawn |
 | `0x7FA390` | `SET_TRANSFORM` | sets a matrix of Direct3D |
 | `0x7FA4F0` | `GET_TRANSFORM` | returns a matrix of Direct3D |
-| `0x8E2458` | `PROJECTION_COPY` | the copy of the projection matrix from which the game computes the matrices for its shaders |
+| `0x8E2458` | `PROJECTION_COPY` | the copy of the projection matrix from which the matrices for the shaders are computed |
 | `0xC1703C` | `CAMERA` | the camera |
 | `0xC7C61C` | `MIRROR_DISTANCE` | the distance of the mirror along that direction |
 | `0xC7C728` | `IS_DRAWING_MIRROR` | whether the picture of a mirror is being drawn |
